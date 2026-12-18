@@ -1,8 +1,35 @@
 {
-  "updated": "2026-10-29T12:52:40.167Z",
+  "updated": "2026-11-26T16:49:13.759Z",
   "source": "shorts",
   "channelId": "UCuiD_quHBSP3BjCEiO0qFTg",
   "items": [
+    {
+      "id": "dhwJWliy22I",
+      "title": "Continuing on the Toon Shader on @touchdesigner  went back in time for a classic feel",
+      "date": "2026-11-26T09:31:59+00:00",
+      "description": "#TouchDesigner #ToonShader #CelShading#CreativeCoding #GLSL",
+      "url": "https://www.youtube.com/shorts/dhwJWliy22I",
+      "embedUrl": "https://www.youtube.com/embed/dhwJWliy22I",
+      "thumb": "assets/social/dhwJWliy22I.jpg"
+    },
+    {
+      "id": "4XGVvvF2zrA",
+      "title": "Toon Shader on TouchDesigner",
+      "date": "2026-11-12T07:42:49+00:00",
+      "description": "So I tried making a toon shader for @touchdesigner for that anime look for realtime visuals and added some additional post process that came with the software for that glow \n#creativetechnology #touchdesigner  #creativecoding #anime #shaders #celshading #toon",
+      "url": "https://www.youtube.com/shorts/4XGVvvF2zrA",
+      "embedUrl": "https://www.youtube.com/embed/4XGVvvF2zrA",
+      "thumb": "assets/social/4XGVvvF2zrA.jpg"
+    },
+    {
+      "id": "GS9W9vQtcW8",
+      "title": "Creating visuals for my room #arduinoproject #touchdesigner #arduino",
+      "date": "2026-11-05T13:55:21+00:00",
+      "description": "I had a Max7219 LED board lying around so I hooked it up using my Arduino board to Touchdesigner to create these visuals. Since it’s a 32x8 LED board with no brightness control (it’s either on or off) the things I could do in terms of visuals is limited but I did come up with pretty neat animations that’s fits a such a low resolution \n\n#creativetechnology #touchdesigner #arduino #creativecoding #interactiveart",
+      "url": "https://www.youtube.com/shorts/GS9W9vQtcW8",
+      "embedUrl": "https://www.youtube.com/embed/GS9W9vQtcW8",
+      "thumb": "assets/social/GS9W9vQtcW8.jpg"
+    },
     {
       "id": "tApvxRlm22E",
       "title": "A F1 digital twin",
