@@ -22,6 +22,22 @@ export const SOCIALS = [
 ];
 
 // ============================================================
+//  GOOGLE ANALYTICS 4
+//  Paste your Measurement ID (starts with "G-") from
+//  analytics.google.com → Admin → Data streams → your web stream.
+//  Leave it empty to switch Google Analytics off.
+//
+//  UK law: GA only loads AFTER a visitor clicks "Accept" on the
+//  cookie banner (js/components/analytics.js). Vercel Analytics
+//  (cookieless) still counts everyone.
+// ============================================================
+
+export const ANALYTICS = {
+  gaId: "G-VX8QVJJNY1",                                // e.g. "G-ABC123XYZ"
+  hosts: ["bipinbaby.info", "www.bipinbaby.info"], // only track on the live site (add ?ga to a URL to test elsewhere)
+};
+
+// ============================================================
 //  YOUTUBE SHORTS SYNC
 //  A GitHub Action (.github/workflows/sync-social.yml) runs
 //  scripts/sync-social.mjs once a day. It reads the Shorts from

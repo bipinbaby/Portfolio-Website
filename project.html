@@ -46,12 +46,14 @@
 
   <script type="module">
     import { initNav, initFooter, initFaces } from './js/components/nav.js';
+    import { initAnalytics }                  from './js/components/analytics.js';
     import { initProjectDetail }    from './js/components/projectDetail.js';
     import { initScene }            from './js/components/scene.js';
     import { initModal }            from './js/components/projectGrid.js';
 
     initNav();
     initFooter();
+    initAnalytics();
     initFaces();
     initScene('projects');
     initModal();

@@ -138,6 +138,7 @@
        ══════════════════════════════════════════════════════ -->
   <script type="module">
     import { initNav, initFooter, initFaces } from './js/components/nav.js';
+    import { initAnalytics }                  from './js/components/analytics.js';
     import { initScene }                      from './js/components/scene.js';
     import { initScrollAnimations }           from './js/components/scrollAnimations.js';
     import { initModal }                      from './js/components/projectGrid.js';
@@ -147,6 +148,7 @@
     // Nav (red pill) + footer + the face (bar + eyes) + page scene + scroll animations
     initNav();
     initFooter();
+    initAnalytics();
     initFaces();
     initScene('home', { awayWhile: '.hero' });   // lower-right creature (hidden behind the hero on phones)
     initScrollAnimations();

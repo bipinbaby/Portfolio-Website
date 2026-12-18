@@ -291,11 +291,13 @@
 
   <script type="module">
     import { initNav, initFooter, initFaces } from './js/components/nav.js';
+    import { initAnalytics }                  from './js/components/analytics.js';
     import { initScrollAnimations }   from './js/components/scrollAnimations.js';
     import { initScene }              from './js/components/scene.js';
     import { initWaves }              from './js/components/wave.js';
     initNav();
     initFooter();
+    initAnalytics();
     initFaces();
     initScene('about');               // the rabbit, fixed in the lower-right corner
     initWaves();
