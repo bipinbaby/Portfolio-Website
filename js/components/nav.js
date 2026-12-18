@@ -325,6 +325,7 @@ export function initFooter() {
           ${SOCIALS.map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`).join('')}
         </nav>
         <p class="footer__copy">© ${year} ${SITE.name}</p>
+        <button type="button" class="footer__cookies" data-cookie-settings>Cookie settings</button>
       </div>
     </div>
   `;

@@ -948,6 +948,61 @@ body > main, body > section, body > footer { position: relative; z-index: 1; }
   color: var(--color-ink);
 }
 
+.footer__cookies {
+  display: none;                 /* shown only when GA is active (html.has-analytics) */
+  font: inherit;
+  font-size: var(--size-small);
+  font-weight: var(--weight-bold);
+  color: var(--color-ink);
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.has-analytics .footer__cookies { display: inline; }
+.footer__cookies:hover { color: var(--color-red); }
+
+/* ── Cookie banner (js/components/analytics.js) ──────────── */
+
+.consent {
+  position: fixed;
+  left: max(var(--space-sm), env(safe-area-inset-left, 0px));
+  bottom: max(var(--space-sm), env(safe-area-inset-bottom, 0px));
+  z-index: 300;                  /* above nav pill + menu */
+  width: min(26rem, calc(100vw - 2 * var(--space-sm)));
+  padding: var(--space-sm) var(--space-sm) var(--space-sm) 1.25rem;
+  background: var(--color-bg-deep);
+  border: var(--frame-width) solid var(--color-yellow);
+  border-radius: 28px;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--size-small);
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: opacity var(--duration-normal) var(--ease-out),
+              transform var(--duration-normal) var(--ease-out);
+}
+.consent.is-visible { opacity: 1; transform: none; }
+.consent__text { margin: 0 0 var(--space-sm); }
+.consent__actions { display: flex; gap: var(--space-xs); }
+.consent__btn {
+  flex: 1;
+  font: inherit;
+  font-weight: var(--weight-bold);
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  border: 3px solid var(--color-yellow);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-default),
+              color var(--duration-fast) var(--ease-default);
+}
+.consent__btn--yes { background: var(--color-yellow); color: var(--color-ink); }
+.consent__btn--no  { background: transparent; color: var(--color-yellow); }
+.consent__btn:hover { background: var(--color-red); border-color: var(--color-red); color: var(--color-text); }
+.consent__btn:focus-visible { outline: 3px solid var(--color-text); outline-offset: 2px; }
+
 /* ── Scroll Indicator ────────────────────────────────────── */
 
 .scroll-indicator {

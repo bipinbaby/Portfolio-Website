@@ -92,12 +92,14 @@
 
   <script type="module">
     import { initNav, initFooter, initFaces } from './js/components/nav.js';
+    import { initAnalytics }                  from './js/components/analytics.js';
     import { initScene }            from './js/components/scene.js';
     import { initWaves }            from './js/components/wave.js';
     import { SOCIALS }              from './js/config.js';
 
     initNav();
     initFooter();
+    initAnalytics();
     initFaces();
     initScene('contact');             // the lizard, fixed in the lower-right corner
     initWaves();
